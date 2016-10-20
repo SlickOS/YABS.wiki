@@ -26,11 +26,11 @@ Targets:
 The build file for YABS itself is as follows:
 ```yaml
 Projects:
-  - Name: Build
+  - Name: YABS
     Variables:
       - SourceDir: Source/
       - ObjectDir: Build/Objects/
-      - Binary: Build/build
+      - Binary: Build/yabs
 
 Configurations:
   - Name: Debug
@@ -55,4 +55,4 @@ Targets:
 Although the YABS build file doesn't use all of the features described before (such as multiple architectures and submodules), it does demonstrate its readability.
 
 ## So How Do I Use It?
-See [Getting Started](https://github.com/SlickOS/BTool/wiki/Getting-Started) to get YABS set up and to make your first build script. For more information on the syntax used on top of YAML, see [Syntax](https://github.com/SlickOS/BTool/wiki/Syntax).
+See [Getting Started](https://github.com/SlickOS/YABS/wiki/Getting-Started) to get YABS set up and to make your first build script. For more information on the syntax used on top of YAML, see [Syntax](https://github.com/SlickOS/YABS/wiki/Syntax).
