@@ -5,13 +5,13 @@ You can start by cloning the main repository using `git clone https://github.com
 
 Once the code is on your computer, use an appropriate build script to build the code for the first time.
 
-On Linux, run `./build-yabs.sh`.
+On Linux, run `./Build.sh`.
 
 On Windows, run `build-yabs.bat`.
 
 Once you've built the program, you can either manually install it by putting it somewhere that your shell can find it, or by running the install script.
 
-On Linux, run `./install-yabs.sh`.
+On Linux, run `./Install.sh`.
 
 On Windows, run `install-yabs.bat`.
 
