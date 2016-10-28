@@ -3,17 +3,23 @@ Chances are that you won't have YABS installed on your computer the first time y
 
 You can start by cloning the main repository using `git clone https://github.com/SlickOS/YABS`.
 
-Once the code is on your computer, use an appropriate build script to build the code for the first time.
+As YABS uses a third party library for YAML parsing ([yaml-cpp](https://github.com/jbeder/yaml-cpp)), you first have to build that. Do do so, run the dependencies script.
 
-On Linux, run `./Build.sh`.
+On Linux, run `Scripts/Linux/Dependencies.sh`.
 
-On Windows, run `build-yabs.bat`.
+On macOS, run `Scripts/macOS/Dependencies.sh`.
+
+Once the library is compiled, use an appropriate build script to build YABS for the first time.
+
+On Linux, run `Scripts/Linux/Build.sh`.
+
+On macOS, run `Scripts/macOS/Build.sh`.
 
 Once you've built the program, you can either manually install it by putting it somewhere that your shell can find it, or by running the install script.
 
-On Linux, run `./Install.sh`.
+On Linux, run `Scripts/Linux/Install.sh`.
 
-On Windows, run `install-yabs.bat`.
+On macOS, run `Scripts/macOS/Install.sh`.
 
 Congratulations! You now have YABS installed on your computer and can get to the fun stuff!
 
